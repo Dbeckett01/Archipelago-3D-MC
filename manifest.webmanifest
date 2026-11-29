@@ -1,0 +1,29 @@
+{
+  "name": "Archipelago 3D (multi-core)",
+  "short_name": "Archipelago MC",
+  "description": "Watch animals evolve from one ancestor across a changing archipelago, in 3D.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B1727",
+  "theme_color": "#0B1727",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
